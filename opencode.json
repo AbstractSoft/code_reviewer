@@ -1,0 +1,73 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "llama.cpp": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "llama.cpp (remote)",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "timeout": 600000,
+        "chunkTimeout": 600000
+      },
+      "models": {
+        "Gemma4-12B": {
+          "name": "gemma-4-12b-it-UD-Q5_K_XL"
+        }
+      }
+    }
+  },
+  "model": "Gemma4-12B",
+  "permission": {
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "ls": "allow",
+      "grep": "allow",
+      "tail": "allow",
+      "cat": "allow",
+      "cmake": "allow",
+      "make": "allow",
+      "ninja": "allow",
+      "clang++": "allow",
+      "g++": "allow",
+      "clangd": "allow",
+      "ctest": "allow",
+      "cpack": "allow",
+      "clang-format": "allow",
+      "clang-tidy": "allow",
+      "/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/clang-tidy": "allow",
+      "/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/clangd": "allow",
+      "/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/clazy-standalone": "allow",
+      "/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/llvm-symbolizer": "allow"
+    }
+ },
+  "mcp": {
+     "cppreference": {
+       "type": "remote",
+       "url": "http://localhost:8082/",
+       "enabled": true,
+       "timeout": 60000
+     }
+   },
+  "lsp": {
+    "clangd": {
+      "command": [
+        "/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/clangd",
+        "--background-index",
+        "--clang-tidy",
+        "--clang-tidy-binary=/Users/eduardghergu/Applications/CLion.app/Contents/bin/clang/mac/aarch64/bin/clang-tidy",
+        "--log=error"
+      ],
+      "extensions": [
+        ".c",
+        ".cc",
+        ".cpp",
+        ".cxx",
+        ".h",
+        ".hh",
+        ".hpp",
+        ".hxx"
+      ]
+    }
+  }
+}
