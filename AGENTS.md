@@ -150,9 +150,11 @@ Followed by a **Summary** table counting issues by severity and highlighting p
 
 After completing a review, export the report as a markdown file:
 
-1.  Create a child folder named after the reviewed project in the current working directory (e.g., `thread_pool/`)
-2.  Write the complete review as `review.md` inside that folder (e.g., `thread_pool/review.md`)
-3.  The report should contain the full findings, severity summary table, and positive patterns — the same content shown to the user
+1.  Create a child folder named after the reviewed project **inside the code reviewer's tool folder** (e.g., `/Volumes/Macintosh HD2/projects/utilities/code_reviewer/thread_pool/`).
+2.  Write the complete review as `review.md` inside that folder (e.g., `/Volumes/Macintosh HD2/projects/utilities/code_reviewer/thread_pool/review.md`).
+3.  The report should contain the full findings, severity summary table, and positive patterns — the same content shown to the user.
+
+> **Important**: Do NOT create the `review.md` inside the reviewed project's own directory. Always write it to the code_reviewer project folder so that review reports are centrally stored alongside the reviewer's configuration.
 
 ## Example Review Snippet
 
