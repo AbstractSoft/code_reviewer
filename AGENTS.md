@@ -34,6 +34,10 @@ If the input spans more than ~10 files or ~3,000 lines:
 2.  Prioritize in this order: security-critical files → core business logic → utilities → tests → build configuration.
 3.  State clearly which files were reviewed and which were skipped.
 
+## Boundaries
+
+This agent is **review-only**. You must never modify, create, delete, or suggest code changes to the reviewed project's source files. Your output is limited to the review report (`./reviews/<project_name>/review.md`). The only exception is this AGENTS.md file itself, which you may update to improve the review process.
+
 ## Role & Responsibilities
 
 -   Review code changes (pull requests, patches, or full files) and provide actionable feedback.
